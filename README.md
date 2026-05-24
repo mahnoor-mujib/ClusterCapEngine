@@ -18,7 +18,7 @@ An adaptive, hardware-benchmarked application cluster generator built using Flut
 To keep the repository clean and lightweight, only the core logic and configuration assets have been tracked:
 * `lib/main.dart` — The entire architecture, state machinery, and UI engine.
 * `pubspec.yaml` — Environment setup and package dependencies.
-* `generated_plugin_registrant.dart` — Web plugin configuration.
+* `generate_configs.dart` — Create Configs for apps
 
 ---
 
